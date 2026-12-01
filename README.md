@@ -230,10 +230,10 @@ My public work so far — a snapshot of my GitHub Skills learning path.
 <a href="https://github.com/Bairavasundaram-A">
   <img src="https://img.shields.io/badge/GitHub-8b5cf6?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
 </a>
-<a href="https://www.linkedin.com/in/YOUR-HANDLE-HERE">
+<a href="https://www.linkedin.com/in/bairava">
   <img src="https://img.shields.io/badge/LinkedIn-4c1d95?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" />
 </a>
-<a href="mailto:YOUR-EMAIL-HERE@example.com">
+<a href="mailto:bairavasundaram637@gmail.com">
   <img src="https://img.shields.io/badge/Email-6d28d9?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" />
 </a>
 <a href="https://YOUR-SITE-HERE.dev">
