@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;section=header&amp;height=200&amp;color=gradient&amp;gradientColors=1a0b2e,4c1d95,7c3aed,8b5cf6&amp;text=%E2%97%86%20BAIRAVASUNDARAM%20A%20%E2%97%86&amp;fontSize=34&amp;fontColor=c4b5fd&amp;fontAlignY=42&amp;desc=Student%20Developer%20%E2%80%A2%20Learning%20in%20Public&amp;descAlignY=62&amp;descAlign=45&amp;animation=fadeIn" width="100%" alt="Bairavasundaram A — Student Developer" />
 
 <!-- ══════════ ANIMATED TAGLINE ══════════ -->
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=24&amp;duration=4500&amp;pause=900&amp;color=C4B5FD&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Initializing+developer+profile...;Student+developer+%E2%80%94+learning+in+public;Git+%26+GitHub+%E2%80%94+branches%2C+commits%2C+pull+requests"/>
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=24&amp;duration=4500&amp;pause=900&amp;color=C4B5FD&amp;center=true&amp;vCenter=true&amp;width=700&amp;"/>
 
 <br/>
 
